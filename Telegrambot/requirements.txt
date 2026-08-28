@@ -1,0 +1,4 @@
+starlette==0.46.2
+python-telegram-bot==21.9
+uvicorn==0.34.0
+# httpx is pulled in automatically by python-telegram-bot
